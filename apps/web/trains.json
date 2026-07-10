@@ -1,0 +1,38 @@
+[
+    {
+        "number": "12461",
+        "name": "VANDE BHARAT EXP",
+        "departure": "06:05",
+        "arrival": "09:05",
+        "duration": "03h 00m",
+        "from": "JODHPUR JN",
+        "to": "ABU ROAD",
+        "price": "₹855",
+        "class": "AC Chair Car (CC)",
+        "runsOn": "M T W T F S S"
+    },
+    {
+        "number": "20693",
+        "name": "JU SBC SUPERFAST",
+        "departure": "06:15",
+        "arrival": "10:10",
+        "duration": "03h 55m",
+        "from": "JODHPUR JN",
+        "to": "ABU ROAD",
+        "price": "₹230",
+        "class": "Sleeper (SL)",
+        "runsOn": "M T W T F S S"
+    },
+    {
+        "number": "19224",
+        "name": "JAT SBIB EXP",
+        "departure": "04:50",
+        "arrival": "09:45",
+        "duration": "04h 55m",
+        "from": "JODHPUR JN",
+        "to": "ABU ROAD",
+        "price": "₹200",
+        "class": "Sleeper (SL)",
+        "runsOn": "M T W T F S S"
+    }
+]
